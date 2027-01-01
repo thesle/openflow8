@@ -1,0 +1,19 @@
+OpenFlow8
+Copyright (C) 2026 Conrad Smith and OpenFlow8 contributors
+
+OpenFlow8 is free software: you can redistribute it and/or modify it under
+the terms of the GNU General Public License version 3 only, as published by
+the Free Software Foundation.
+
+OpenFlow8 is distributed in the hope that it will be useful, but WITHOUT ANY
+WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR
+A PARTICULAR PURPOSE. See LICENSE for the full license text.
+
+This is an independent, community-developed project and is not affiliated
+with, endorsed by, or supported by Behringer or Music Tribe.
+
+Protocol facts and implementation details were informed by independent testing
+and by the GPL-3.0-licensed community reverse-engineering projects
+abelroes/flow-8-midi and LetsKetchup/flow8-web-remote. OpenFlow8 does not use
+Behringer or Music Tribe source code, firmware, logos, or trademarks other
+than descriptive references to the supported hardware.

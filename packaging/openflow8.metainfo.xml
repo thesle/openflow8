@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.thesle.openflow8</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-only</project_license>
+  <name>OpenFlow8</name>
+  <summary>Unofficial desktop controller for the Behringer FLOW 8 digital mixer</summary>
+  <description>
+    <p>
+      OpenFlow8 is an independent, community-developed open-source desktop
+      control application for the Behringer FLOW 8 digital mixer. It controls
+      channel and bus levels, gain, EQ, routing sends, effects, monitor mixes,
+      and application-local presets over USB MIDI, with Bluetooth LE used for
+      mixer state synchronization and headphone-level control.
+    </p>
+    <p>
+      This project is not affiliated with, endorsed by, or supported by
+      Behringer or Music Tribe.
+    </p>
+  </description>
+  <launchable type="desktop-id">io.github.thesle.openflow8.desktop</launchable>
+  <url type="homepage">https://github.com/thesle/openflow8</url>
+  <url type="bugtracker">https://github.com/thesle/openflow8/issues</url>
+  <developer id="io.github.thesle">
+    <name>Conrad Smith and OpenFlow8 contributors</name>
+  </developer>
+  <content_rating type="oars-1.1"/>
+  <categories>
+    <category>Audio</category>
+    <category>AudioVideo</category>
+  </categories>
+  <keywords>
+    <keyword>audio</keyword>
+    <keyword>mixer</keyword>
+    <keyword>midi</keyword>
+    <keyword>bluetooth</keyword>
+    <keyword>flow8</keyword>
+  </keywords>
+  <supports>
+    <control>pointing</control>
+    <control>keyboard</control>
+  </supports>
+</component>

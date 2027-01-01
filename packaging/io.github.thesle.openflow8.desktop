@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=OpenFlow8
+Comment=Unofficial desktop controller for the Behringer FLOW 8 digital mixer
+Exec=openflow8
+Icon=openflow8
+Terminal=false
+Categories=Audio;AudioVideo;
+Keywords=audio;mixer;midi;bluetooth;

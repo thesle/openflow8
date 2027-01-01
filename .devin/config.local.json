@@ -1,0 +1,31 @@
+{
+  "permissions": {
+    "allow": [
+      "Exec(aconnect)",
+      "Exec(pkg-config)",
+      "Exec(xwininfo)",
+      "Exec(xdotool search)",
+      "Exec(convert)",
+      "Exec(xdotool getwindowgeometry)",
+      "Exec(xdotool windowactivate)",
+      "Exec(ldconfig)",
+      "Exec(bluetoothctl devices)",
+      "Exec(kill)",
+      "Exec(xdotool windowraise)",
+      "Exec(bluetoothctl info)",
+      "Exec(wget)",
+      "Exec(identify)",
+      "Exec(xdotool getactivewindow)",
+      "Exec(ldd)",
+      "Exec(/home/conrad/coding/flow8/build/tools/appimagetool-extract/squashfs-root/usr/bin/appimagetool)",
+      "Exec(command)",
+      "Exec(appstreamcli validate)",
+      "Exec(diff)",
+      "Exec(cmp)",
+      "Exec(rm)",
+      "Exec(mv)",
+      "Exec(xdotool getwindowname)",
+      "Exec(xdotool key)"
+    ]
+  }
+}
